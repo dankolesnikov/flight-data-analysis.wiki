@@ -16,3 +16,7 @@ On Saturday, I and Kushal had met and collaborated on setting up the environment
 * Start coding the queries.
    * Useful link: [Useful read](http://annapawlicka.com/how-to-process-small-dataset-with-cascalog/)
 * Create a Python web server for the report.
+
+### Total hours:
+
+Total hours spent: 5
