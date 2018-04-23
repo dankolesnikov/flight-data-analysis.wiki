@@ -9,4 +9,7 @@ UPDATE: Sucessfully tokenized an example input.
 
 04.20.18 4:15PM-5:45PM: Rearranged structure a little bit. Added a new dependency that should help us parse the csv file. Fixed github issue where my commits were not being attributed and were under no name. Talked a bit about the code/structure/IDE issues with group but ran into many issues. Will try to get everything resolved soon. 
 
-Total hours this week: 5.5 hours (Out of Class) Total hours on project: 4 hours
+04.22.18 9:10PM-9:40PM: HW10 Directory and work. (Not project related)
+
+
+Total hours this week: 6 hours (Out of Class) Total hours on project: 4 hours
