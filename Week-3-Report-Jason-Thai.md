@@ -12,5 +12,7 @@
 
 04.27.18 9:00 - 10:50 (hw10)Fixed cycle and made it more efficient. Did the queries and updated txt file. 
 
+04.27.18 11:25 - (?) At the library working on project. 
+
 
 Total hours this week: 12.5 hours (Out of Class) Total hours on project: 0 hours
