@@ -14,5 +14,8 @@
 
 04.27.18 12:30 - 5:40 Worked on project. Was able to load the csv file into a string. Able to parse the string into a list of each individual element. Learned a lot about defn functions and was trying to do all my calculations by working with the 8th element, 16th element, 24th element of the list, etc. Changed implementation to instead parse per column and was able to get only the information we want from each column and also parse the csv file per column.
 
+04.27.18 6:00 - 6:30 Discussed HW10 (not prject related).
 
-Total hours this week: 16.5 hours (Out of Class) Total hours on project: 5 hours
+04.28.18 6:30 - 7:00 Discussed current code with group through group call.
+
+Total hours this week: 17.5 hours (Out of Class) Total hours on project: 5.5 hours
