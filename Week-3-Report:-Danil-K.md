@@ -16,4 +16,11 @@
 * Variables are prefixed with ? or !
 * Wrong to think of **predicates** as functions that take an input and produce an output.
 * Think of **predicates** as defining a constraint between a set of inputs and a set of outputs.
-    * Example: ```(* ?x ?x :> ?x)```
+    * Example: `(* ?x ?x :> ?x)` predicate will be true only of a product of x * x will be the same i.e. x has to be 0 or 1.
+* Four types of predicates in Cascalog:
+    * Functions - define constraint between a set of inputs and a set of outputs.   
+        * Example: Addition and Multiplication
+    * Filters - define constraint just on a set of inputs.
+        * Example: greater/less than
+    * Aggregators - define computation on a group of tuples
+    * Generators: *finite sources of tuples*
