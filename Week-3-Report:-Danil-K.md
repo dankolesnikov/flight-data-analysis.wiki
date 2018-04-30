@@ -1,5 +1,15 @@
 # Week 3 
 
+This weeks worth was dedicated to learning Hadoop, clojure and Cascalog syntax. Nathan Marz's talk has been invaluable. Below are notes I took during my studies. Avi and myself have brainstormed on what we want to with data as well as how to. Solid knowledge of higher-order functions have helped us to come with an elegant solution on the whiteboard. 
+
+### Remaining Tasks:
+
+* Translate psedocode into clojiure
+* Fix things that will break.
+* Write report.
+* Write Bash script.
+
+
 ## Learning Hadoop and Cascalog
 > Resource: [Cascalog: Making Data Processing Fun Again - Nathan Marz
 ](https://www.youtube.com/watch?v=7qq_PmwplEc) 
@@ -24,3 +34,16 @@
         * Example: greater/less than
     * Aggregators - define computation on a group of tuples
     * Generators: *finite sources of tuples*
+        * Example: Closure vector of tuples.
+
+**Syntax:**
+
+``(?<- (stdout) [?person] (age ?person ?age) (< ?age 30))``
+
+Syntax breakdown:
+
+* ``?<-`` - Define and execute a query
+* ``(stdout)``- where to emit results
+* `[?person]` - output variables
+* `(age ?person ?age)` - generator *predicate*
+* `(< ?age 30)` - filter *predicate*
