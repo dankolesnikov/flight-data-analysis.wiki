@@ -76,6 +76,12 @@ returns a vector containing the result of applying each fn to the
 args (left-to-right).
 ((juxt a b c) x) => [(a x) (b x) (c x)]
 
+Example:
+
+`;; Extract values from a map, treating keywords as functions.
+((juxt :a :b) {:a 1 :b 2 :c 3 :d 4})
+;;=> [1 2]`
+
 ## Hours spent
 
 Approx. 10 hr
