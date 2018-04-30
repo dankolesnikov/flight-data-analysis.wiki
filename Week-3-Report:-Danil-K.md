@@ -2,6 +2,24 @@
 
 This weeks worth was dedicated to learning Hadoop, clojure and Cascalog syntax. Nathan Marz's talk has been invaluable. Below are notes I took during my studies. Avi and myself have brainstormed on what we want to with data as well as how to. Solid knowledge of higher-order functions have helped us to come with an elegant solution on the whiteboard. 
 
+## Pseudo code:
+
+Use higher-order functions.
+
+Do this for departure delay and arrival delay separately.
+
+1. Compute Average delay time(**ADT**) per carrier.
+2. Build a map<ADT: double, Carrier: str>
+3. Find 5 worst airlines from that map.
+4. Do this for the last 5 years.
+5. Did airlines improve?
+
+If there is time left for the project we can explore reason for cancelation of the flight.
+
+* **CancellationCode	reason for cancellation (A = carrier, B = weather, C = NAS, D = security)**
+
+
+
 ### Remaining Tasks:
 
 * Translate psedocode into clojiure
@@ -36,9 +54,11 @@ This weeks worth was dedicated to learning Hadoop, clojure and Cascalog syntax. 
     * Generators: *finite sources of tuples*
         * Example: Closure vector of tuples.
 
-**Syntax:**
+## Syntax:
 
+### Example 1:
 ``(?<- (stdout) [?person] (age ?person ?age) (< ?age 30))``
+Return all person objects whose age is less than 30.
 
 Syntax breakdown:
 
@@ -47,3 +67,15 @@ Syntax breakdown:
 * `[?person]` - output variables
 * `(age ?person ?age)` - generator *predicate*
 * `(< ?age 30)` - filter *predicate*
+
+### Juxt
+
+> Takes a set of functions and returns a fn that is the juxtaposition
+of those fns.  The returned fn takes a variable number of args, and
+returns a vector containing the result of applying each fn to the
+args (left-to-right).
+((juxt a b c) x) => [(a x) (b x) (c x)]
+
+## Hours spent
+
+Approx. 10 hr
