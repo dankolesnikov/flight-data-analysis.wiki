@@ -30,6 +30,8 @@ Tasks for the team:
 ### Jason
 * study the code that I merged into master. 
 * Try to uncomment the lines in write-csv function and see what happens. Is your laptop able to produce a csv file with for all airlines? Mine crashes - I believe too many hadoop jobs.
+* If your laptop able to produce csv file with all airlines?
+* If not, figure out how to fix it. I have a function that simply maps average-by-airline over a list of names.
 
 ### Kushal
 
@@ -38,7 +40,7 @@ Tasks for the team:
 * **Modify core.clj to create more csv files** - use year as a parameter for existing functions, figure out whats the best way to produce csv files for each year. 
 * **Delete** slides from GitHub, lets have only source code in the repo
 * Setup a web-server on Firebase or GCloud - it can be Python script or NodeJs, whatever you are more comfortable with.
-* Upload slides.js on that server and provide us with the link. 
+* Prepare graphs, upload slides.js on that server and provide us with the link. 
 
 ### Avi
 
