@@ -30,8 +30,7 @@ Tasks for the team:
 ### Jason
 * study the code that I merged into master. 
 * Try to uncomment the lines in write-csv function and see what happens. Is your laptop able to produce a csv file with for all airlines? Mine crashes - I believe too many hadoop jobs.
-* If your laptop able to produce csv file with all airlines?
-* If not, figure out how to fix it. I have a function that simply maps average-by-airline over a list of names.
+* If not, figure out how to fix it. I have a function that simply maps average-by-airline over a list of names. It works, if you use it and look carefully at the output log after crash you can see a proper result for the first 5 airlines.
 
 ### Kushal
 
