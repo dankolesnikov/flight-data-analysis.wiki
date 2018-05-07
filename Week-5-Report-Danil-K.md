@@ -6,6 +6,8 @@
 
 2:00AM - Run hadoop jobs on the very large data set from 2012-2018 including. Everything is working!
 
+4:00AM - Map out tasks for Monday
+
 ### Tasks
 
 * Get an update from Kushal on running Hadoop on Amazon.
