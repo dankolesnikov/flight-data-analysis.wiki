@@ -10,7 +10,7 @@
 
 ### Tasks
 
-* Get an update from Kushal on running Hadoop on Amazon.
+* ~~Get an update from Kushal on running Hadoop on Amazon.~~
 * Kushal needs to create pie charts based on the data provided.
 * If data is not suitable for plotting, modify Clojure code.
 * Start working on slides. 
