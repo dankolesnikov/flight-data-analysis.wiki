@@ -17,4 +17,4 @@
    * What have we achieved? 
    * Difficulties with the project.
    * Why clojure is a great language for big data processing. 
-* Talk to professor during office hours to look over out report. Is it our report explanatory enough?
+* Talk to professor during office hours to look over out report. Is our report explanatory enough?
