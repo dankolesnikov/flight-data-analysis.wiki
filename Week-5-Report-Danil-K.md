@@ -3,6 +3,7 @@
 ## Monday 
 
 12:00 AM - Meet Jason in the library and collaborate on tweaking several functions in the code to adjust for parsing csv file by year. Successfully completed.
+
 2:00AM - Run hadoop jobs on the very large data set from 2012-2018 including. Everything is working!
 
 ### Tasks
