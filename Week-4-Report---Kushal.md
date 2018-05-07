@@ -19,7 +19,10 @@ Worked on fixing a few Cascalog queries so they would properly execute. Wrote a 
 Solo
 
 Got Hadoop Single Node Cluster Setup Working
+
 Set up S3 Web Server
+
 Fixed Dependencies for Jar Export
+
 Split CSV file for easier parsing
 
