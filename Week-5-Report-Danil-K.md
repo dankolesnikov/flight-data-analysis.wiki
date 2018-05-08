@@ -25,6 +25,8 @@
 
 * Researched how to write bash script
 * Create a bash script for the professor to run our project
+* Working on scaling data by multiplying by 100
+* Need to add headers to the csv output
 
 # Remaining tasks
 
