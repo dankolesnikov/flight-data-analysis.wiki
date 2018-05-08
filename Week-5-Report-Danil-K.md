@@ -18,3 +18,17 @@
    * Difficulties with the project.
    * Why clojure is a great language for big data processing. 
 * ~~Talk to professor during office hours to look over our report. Is our report explanatory enough?~~
+
+## Tuesday 
+
+12AM-5AM - Start working on the project
+
+* Researched how to write bash script
+* Create a bash script for the professor to run our project
+
+# Remaining tasks
+
+* Finish setting up Hadoop 
+* Add data visualization into slides
+* Finalize slides
+* Test Bash script on clean linux
