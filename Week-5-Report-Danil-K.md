@@ -11,10 +11,10 @@
 ### Tasks
 
 * ~~Get an update from Kushal on running Hadoop on Amazon.~~
-* Kushal needs to create pie charts based on the data provided.
-* If data is not suitable for plotting, modify Clojure code.
+* ~~Kushal needs to create pie charts based on the data provided.~~
+* ~~If data is not suitable for plotting, modify Clojure code.~~
 * Start working on slides. 
    * What have we achieved? 
    * Difficulties with the project.
    * Why clojure is a great language for big data processing. 
-* Talk to professor during office hours to look over our report. Is our report explanatory enough?
+* ~~Talk to professor during office hours to look over our report. Is our report explanatory enough?~~
